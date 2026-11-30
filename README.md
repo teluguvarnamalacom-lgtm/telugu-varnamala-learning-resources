@@ -39,3 +39,11 @@ Visit our website for Telugu alphabet guides, learning materials, and educationa
 👉 https://teluguvarnamala.com/
 
 **A Little Telugu. A Lasting Connection.**
+## Telugu Learning Resources
+
+- [Learn Telugu](https://teluguvarnamala.com/learn-telugu/)
+- [Telugu Alphabets](https://teluguvarnamala.com/telugu-alphabets/)
+- [Telugu Achulu (Vowels)](https://teluguvarnamala.com/telugu-achulu/)
+- [Telugu Hallulu (Consonants)](https://teluguvarnamala.com/telugu-hallulu/)
+- [Telugu Gunintalu](https://teluguvarnamala.com/telugu-gunintalu/)
+- [Telugu Ottulu](https://teluguvarnamala.com/telugu-ottulu/)
